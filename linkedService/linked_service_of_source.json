@@ -1,0 +1,18 @@
+{
+	"name": "linked_service_of_source",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"sasUri": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "adf_source_AzureKeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "adf-keys",
+				"secretVersion": "131ce1cb9ba94fda803df2e6e727dcb2"
+			}
+		}
+	}
+}
