@@ -5,20 +5,11 @@
 			"referenceName": "linked_s_raw_AzureDataLakeStorage",
 			"type": "LinkedServiceReference"
 		},
-		"parameters": {
-			"allfile": {
-				"type": "string"
-			}
-		},
 		"annotations": [],
 		"type": "DelimitedText",
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": {
-					"value": "@dataset().allfile",
-					"type": "Expression"
-				},
 				"fileSystem": "raw-files"
 			},
 			"columnDelimiter": ",",

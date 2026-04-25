@@ -9,7 +9,7 @@
 			"folderName": {
 				"type": "string"
 			},
-			"filename": {
+			"allfiles": {
 				"type": "string"
 			}
 		},
@@ -19,10 +19,10 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": {
-					"value": "@dataset().filename",
+					"value": "@dataset().allfiles",
 					"type": "Expression"
 				},
-				"fileSystem": {
+				"folderPath": {
 					"value": "@dataset().folderName",
 					"type": "Expression"
 				}

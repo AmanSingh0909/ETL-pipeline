@@ -16,13 +16,7 @@
 				"typeProperties": {
 					"dataset": {
 						"referenceName": "source_dataset",
-						"type": "DatasetReference",
-						"parameters": {
-							"allfile": {
-								"value": "@pipeline().parameters.allfile",
-								"type": "Expression"
-							}
-						}
+						"type": "DatasetReference"
 					},
 					"fieldList": [
 						"childItems"
@@ -53,6 +47,7 @@
 						"value": "@activity('Get Metadata1').output.childItems",
 						"type": "Expression"
 					},
+					"isSequential": true,
 					"activities": [
 						{
 							"name": "Copy data1",
@@ -109,13 +104,7 @@
 							"inputs": [
 								{
 									"referenceName": "source_dataset",
-									"type": "DatasetReference",
-									"parameters": {
-										"allfile": {
-											"value": "@item().name",
-											"type": "Expression"
-										}
-									}
+									"type": "DatasetReference"
 								}
 							],
 							"outputs": [
@@ -124,11 +113,11 @@
 									"type": "DatasetReference",
 									"parameters": {
 										"folderName": {
-											"value": "@replace(item().name, '.csv', '')",
+											"value": "@replace(variables('currentfilename'), '.csv', '')",
 											"type": "Expression"
 										},
-										"filename": {
-											"value": "@item().name",
+										"allfiles": {
+											"value": "@variables('currentfilename')",
 											"type": "Expression"
 										}
 									}
@@ -145,9 +134,9 @@
 							},
 							"userProperties": [],
 							"typeProperties": {
-								"variableName": "allfile",
+								"variableName": "currentfilename",
 								"value": {
-									"value": "@pipeline().parameters.allfile",
+									"value": "@item().name",
 									"type": "Expression"
 								}
 							}
@@ -156,14 +145,11 @@
 				}
 			}
 		],
-		"parameters": {
-			"allfile": {
-				"type": "string",
-				"defaultValue": "*csv"
-			}
-		},
 		"variables": {
 			"allfile": {
+				"type": "String"
+			},
+			"currentfilename": {
 				"type": "String"
 			}
 		},
