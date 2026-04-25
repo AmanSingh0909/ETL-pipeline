@@ -158,7 +158,8 @@
 		],
 		"parameters": {
 			"allfile": {
-				"type": "string"
+				"type": "string",
+				"defaultValue": "*csv"
 			}
 		},
 		"variables": {
