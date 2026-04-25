@@ -1,0 +1,10 @@
+{
+	"name": "linked_s_raw_AzureDataLakeStorage",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://rawfiles4545.dfs.core.windows.net/"
+		}
+	}
+}
