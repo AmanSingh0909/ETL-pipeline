@@ -25,7 +25,8 @@
 				"folderPath": {
 					"value": "@dataset().folderName",
 					"type": "Expression"
-				}
+				},
+				"fileSystem": "bronze-layer"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
