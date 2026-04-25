@@ -13,7 +13,6 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
-				"userProperties": [],
 				"typeProperties": {
 					"dataset": {
 						"referenceName": "source_dataset",
@@ -58,7 +57,14 @@
 						{
 							"name": "Copy data1",
 							"type": "Copy",
-							"dependsOn": [],
+							"dependsOn": [
+								{
+									"activity": "Set variable1",
+									"dependencyConditions": [
+										"Succeeded"
+									]
+								}
+							],
 							"policy": {
 								"timeout": "0.12:00:00",
 								"retry": 0,
@@ -128,6 +134,23 @@
 									}
 								}
 							]
+						},
+						{
+							"name": "Set variable1",
+							"type": "SetVariable",
+							"dependsOn": [],
+							"policy": {
+								"secureOutput": false,
+								"secureInput": false
+							},
+							"userProperties": [],
+							"typeProperties": {
+								"variableName": "allfile",
+								"value": {
+									"value": "@pipeline().parameters.allfile",
+									"type": "Expression"
+								}
+							}
 						}
 					]
 				}
@@ -136,6 +159,11 @@
 		"parameters": {
 			"allfile": {
 				"type": "string"
+			}
+		},
+		"variables": {
+			"allfile": {
+				"type": "String"
 			}
 		},
 		"annotations": []
