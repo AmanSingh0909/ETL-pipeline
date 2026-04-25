@@ -4,7 +4,7 @@
 		"annotations": [],
 		"type": "AzureBlobFS",
 		"typeProperties": {
-			"url": "https://travel2adls.dfs.core.windows.net/"
+			"url": "https://rawfiles4545.dfs.core.windows.net/"
 		}
 	}
 }
