@@ -1,0 +1,17 @@
+{
+	"name": "SQL script 2",
+	"properties": {
+		"content": {
+			"query": "SELECT TOP (100) [customer_id]\n,[customer_zip_code_prefix]\n,[customer_city]\n,[customer_state]\n,[layer]\n,[created_at]\n FROM [dbo].[customers_gold]",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "sqlded",
+				"poolName": "sqlded"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}

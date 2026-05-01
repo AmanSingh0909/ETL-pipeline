@@ -1,0 +1,17 @@
+{
+	"name": "SQL script 1",
+	"properties": {
+		"content": {
+			"query": "\n\n\n-- Run inside Synapse Dedicated Pool\nCOPY INTO dbo.customers_gold\nFROM 'https://travel2adls.dfs.core.windows.net/gold-layer/customers_gold/*.parquet'\nWITH (\n    FILE_TYPE        = 'PARQUET',\n    CREDENTIAL       = (IDENTITY = 'Managed Identity'),\n    AUTO_CREATE_TABLE = 'ON'\n)",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "sqlded",
+				"poolName": "sqlded"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}
