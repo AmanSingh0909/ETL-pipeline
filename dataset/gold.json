@@ -1,0 +1,46 @@
+{
+	"name": "gold",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "linked_gold_AzureDataLakeStorage1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "part-00000-069310ba-75be-476e-ae94-598bbb3aa6a7-c000.snappy.parquet",
+				"folderPath": "customers_gold",
+				"fileSystem": "gold-layer"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": [
+			{
+				"name": "customer_id",
+				"type": "UTF8"
+			},
+			{
+				"name": "customer_zip_code_prefix",
+				"type": "INT32"
+			},
+			{
+				"name": "customer_city",
+				"type": "UTF8"
+			},
+			{
+				"name": "customer_state",
+				"type": "UTF8"
+			},
+			{
+				"name": "layer",
+				"type": "UTF8"
+			},
+			{
+				"name": "created_at",
+				"type": "INT96"
+			}
+		]
+	}
+}
