@@ -1,0 +1,7 @@
+{
+	"name": "synapse-ws-custstgacct--travellllls4545-travel2adls",
+	"properties": {
+		"privateLinkResourceId": "/subscriptions/400c8194-cd41-4fa7-8f91-772f080f0107/resourceGroups/travel-grp/providers/Microsoft.Storage/storageAccounts/travel2adls",
+		"groupId": "dfs"
+	}
+}

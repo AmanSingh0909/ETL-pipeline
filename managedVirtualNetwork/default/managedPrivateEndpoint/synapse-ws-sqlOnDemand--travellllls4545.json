@@ -1,0 +1,10 @@
+{
+	"name": "synapse-ws-sqlOnDemand--travellllls4545",
+	"properties": {
+		"privateLinkResourceId": "/subscriptions/400c8194-cd41-4fa7-8f91-772f080f0107/resourceGroups/travel-grp/providers/Microsoft.Synapse/workspaces/travellllls4545",
+		"groupId": "sqlOnDemand",
+		"fqdns": [
+			"travellllls4545-ondemand.37655fde-4d10-48e4-9fd6-93520ee8c32a.sql.azuresynapse.net"
+		]
+	}
+}
