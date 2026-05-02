@@ -1,0 +1,23 @@
+{
+	"name": "linked_gold_layer_AzureSynapseAnalytics1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDW",
+		"typeProperties": {
+			"server": "travellllls4545.sql.azuresynapse.net",
+			"database": "sqlsdd45",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "dbadmin",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "sql_AzureKeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "sqlpooled"
+			}
+		}
+	}
+}

@@ -7,8 +7,8 @@
 				"language": "sql"
 			},
 			"currentConnection": {
-				"databaseName": "sqlded",
-				"poolName": "sqlded"
+				"databaseName": "sqlsdd45",
+				"poolName": "sqlsdd45"
 			},
 			"resultLimit": 5000
 		},

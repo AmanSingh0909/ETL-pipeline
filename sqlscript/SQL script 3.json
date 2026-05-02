@@ -1,0 +1,17 @@
+{
+	"name": "SQL script 3",
+	"properties": {
+		"content": {
+			"query": "-- Run this in Synapse SQL Pool\nCREATE TABLE dbo.seller_revenue (\n    seller_id               VARCHAR(255),\n    total_orders            BIGINT,\n    unique_products_sold    BIGINT,\n    total_revenue           FLOAT,\n    total_shipping_collected FLOAT,\n    gross_revenue           FLOAT,\n    avg_product_price       FLOAT\n)\nWITH (\n    DISTRIBUTION = HASH(seller_id),   -- best for joins on seller_id\n    CLUSTERED COLUMNSTORE INDEX        -- optimal for analytical queries\n);\n\n-- Check how many rows actually loaded\nSELECT COUNT(*)                          AS total_rows,\n       COUNT(gross_revenue)              AS non_null_gross,   -- excludes NULLs\n       COUNT(*) - COUNT(gross_revenue)   AS null_count\nFROM dbo.seller_revenue;\n\n\n-- Run in Synapse after load\nSELECT COUNT(*)       AS total_rows,\n       SUM(gross_revenue) AS total_gross\nFROM dbo.seller_revenue;",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "sqlsdd45",
+				"poolName": "sqlsdd45"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}

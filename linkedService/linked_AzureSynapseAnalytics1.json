@@ -5,7 +5,7 @@
 		"type": "AzureSqlDW",
 		"typeProperties": {
 			"server": "travellllls4545.sql.azuresynapse.net",
-			"database": "sqlded",
+			"database": "sqlsdd45",
 			"encrypt": "mandatory",
 			"trustServerCertificate": true,
 			"authenticationType": "SQL",
