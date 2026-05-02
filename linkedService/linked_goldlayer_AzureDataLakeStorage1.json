@@ -1,0 +1,10 @@
+{
+	"name": "linked_goldlayer_AzureDataLakeStorage1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://travel2adls.dfs.core.windows.net/"
+		}
+	}
+}
