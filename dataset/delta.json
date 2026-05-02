@@ -1,0 +1,50 @@
+{
+	"name": "delta",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "linked_goldlayer_AzureDataLakeStorage1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "part-00000-d11ef065-55f9-4109-814a-8ed5221182a3-c000.snappy.parquet",
+				"folderPath": "seller_gold",
+				"fileSystem": "gold-layer"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": [
+			{
+				"name": "seller_id",
+				"type": "UTF8"
+			},
+			{
+				"name": "total_orders",
+				"type": "INT64"
+			},
+			{
+				"name": "unique_products_sold",
+				"type": "INT64"
+			},
+			{
+				"name": "total_revenue",
+				"type": "DOUBLE"
+			},
+			{
+				"name": "total_shipping_collected",
+				"type": "DOUBLE"
+			},
+			{
+				"name": "gross_revenue",
+				"type": "DOUBLE"
+			},
+			{
+				"name": "avg_product_price",
+				"type": "DOUBLE"
+			}
+		]
+	}
+}
