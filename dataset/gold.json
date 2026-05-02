@@ -5,12 +5,20 @@
 			"referenceName": "linked_gold_AzureDataLakeStorage1",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"allfile": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "Parquet",
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileName": "part-00000-069310ba-75be-476e-ae94-598bbb3aa6a7-c000.snappy.parquet",
+				"fileName": {
+					"value": "@dataset().allfile",
+					"type": "Expression"
+				},
 				"folderPath": "customers_gold",
 				"fileSystem": "gold-layer"
 			},
